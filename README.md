@@ -14,6 +14,6 @@ Esta seccion fue agregada despues de publicar el repositorio en
 GitHub.
 Estoy aprendiendo a sincronizar cambios entre mi repositorio local y
 remoto.-
-## Actualizacin desde repositorio clonado
+## Actualizacion desde repositorio clonado
 Estos cambios se realizaron desde una copia clonada del proyecto.
 Estoy practicando como sincronizar cambios desde un clon hacia GitHub" 
