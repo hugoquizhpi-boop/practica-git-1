@@ -13,4 +13,4 @@ Publicar en GitHub.
 Esta secci√≥n fue agregada despu√©s de publicar el repositorio en
 GitHub.
 Estoy aprendiendo a sincronizar cambios entre mi repositorio local y
-remoto.
+remoto.-p "## Actualizaci¢n desde repositorio clonado\nEstos cambios se realizaron desde una copia clonada del proyecto.\nEstoy practicando c¢mo sincronizar cambios desde un clon hacia GitHub" 
