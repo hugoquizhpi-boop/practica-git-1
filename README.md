@@ -6,7 +6,7 @@ Hacer cambios.
 Crear commits.
 Trabajarcon ramas.
 Publicar en GitHub.
-##Instrucciones de uso
+## Instrucciones de uso
 -Este proyecto es un practica Git
 -Aqui aprenderas a manejar repositorios locales y remotos
 ## Actualización de contenido
